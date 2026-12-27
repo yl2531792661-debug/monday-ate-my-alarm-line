@@ -17,6 +17,7 @@ ENTRY = "Monday didn't eat my alarm — it licked the plate, hid my keys, and le
 def main() -> None:
     assert 1 <= len(ENTRY) <= 160, "entry must be 1 to 160 characters"
     assert ENTRY.strip(), "entry must not be only white space"
+    assert "licked the plate" in ENTRY and "bus driver" in ENTRY, "line must keep the plate and the hostage negotiation"
     assert "\n" not in ENTRY, "entry must be one line"
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -28,4 +29,5 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 
-# Revision: entry re-read once for timing; the last beat stays.
+# Final note: Monday did not just eat the alarm, it licked the plate
+# and left a hostage negotiation with the bus driver.
